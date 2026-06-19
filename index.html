@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Work | DevArchitect Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed": "#131b2e",
+                      "tertiary-fixed-dim": "#b7c8e1",
+                      "surface": "#f9f9f9",
+                      "background": "#f9f9f9",
+                      "outline": "#777587",
+                      "on-primary-container": "#dad7ff",
+                      "surface-dim": "#dadada",
+                      "surface-container-high": "#e8e8e8",
+                      "primary-fixed": "#e2dfff",
+                      "on-tertiary": "#ffffff",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "inverse-primary": "#c3c0ff",
+                      "secondary-fixed-dim": "#bec6e0",
+                      "on-error": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "on-secondary-fixed-variant": "#3f465c",
+                      "surface-variant": "#e2e2e2",
+                      "surface-bright": "#f9f9f9",
+                      "secondary-fixed": "#dae2fd",
+                      "on-surface-variant": "#464555",
+                      "on-surface": "#1a1c1c",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "on-error-container": "#93000a",
+                      "tertiary-container": "#516177",
+                      "on-secondary-container": "#5c647a",
+                      "on-tertiary-fixed-variant": "#38485d",
+                      "secondary-container": "#dae2fd",
+                      "tertiary-fixed": "#d3e4fe",
+                      "primary": "#3525cd",
+                      "error": "#ba1a1a",
+                      "surface-tint": "#4d44e3",
+                      "surface-container": "#eeeeee",
+                      "outline-variant": "#c7c4d8",
+                      "on-background": "#1a1c1c",
+                      "on-primary": "#ffffff",
+                      "on-tertiary-fixed": "#0b1c30",
+                      "inverse-surface": "#2f3131",
+                      "inverse-on-surface": "#f0f1f1",
+                      "secondary": "#565e74",
+                      "surface-container-highest": "#e2e2e2",
+                      "tertiary": "#3a495f",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-container": "#ccdcf7",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed": "#0f0069",
+                      "surface-container-low": "#f3f3f3",
+                      "primary-container": "#4f46e5"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "stack-md": "16px",
+                      "stack-sm": "8px",
+                      "section-gap": "120px",
+                      "margin-desktop": "40px",
+                      "container-max": "1200px",
+                      "margin-mobile": "16px",
+                      "stack-lg": "32px"
+              },
+              "fontFamily": {
+                      "display": ["Inter"],
+                      "code": ["JetBrains Mono"],
+                      "body-md": ["Inter"],
+                      "h2": ["Inter"],
+                      "h1": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "display-mobile": ["Inter"],
+                      "label-caps": ["Inter"]
+              },
+              "fontSize": {
+                      "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "code": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "h2": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "h1": ["30px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "display-mobile": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .project-card:hover .project-image {
+            transform: scale(1.02);
+        }
+        .glass-header {
+            background: rgba(249, 249, 249, 0.8);
+            backdrop-filter: blur(12px);
+        }
+        @media (prefers-color-scheme: dark) {
+            .glass-header {
+                background: rgba(26, 28, 28, 0.8);
+            }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto glass-header border-b border-outline-variant dark:border-outline">
+<div class="font-display text-h2 font-bold text-on-surface dark:text-surface-lowest">DevArchitect</div>
+<nav class="hidden md:flex items-center gap-stack-lg font-body-md text-body-md font-medium">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary pb-1" href="#">Work</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors" href="#">About</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors" href="#">Blog</a>
+</nav>
+<button class="bg-primary text-on-primary px-stack-lg py-2 rounded-lg font-medium hover:opacity-90 active:scale-95 transition-all duration-200">
+            Contact Me
+        </button>
+</header>
+<main class="pt-32 pb-section-gap max-w-container-max mx-auto px-margin-desktop">
+<!-- Hero Section -->
+<section class="mb-stack-lg">
+<h1 class="font-display text-display mb-4">Selected Works.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                A showcase of architecturally sound solutions, from scalable web applications to performance-tuned internal APIs.
+            </p>
+</section>
+<!-- Filter Chips (Custom Component for Work Page) -->
+<div class="flex flex-wrap gap-stack-sm mb-stack-lg">
+<button class="bg-primary text-on-primary font-label-caps text-label-caps px-4 py-2 rounded-full uppercase transition-all">All Projects</button>
+<button class="bg-surface-container text-on-surface-variant font-label-caps text-label-caps px-4 py-2 rounded-full uppercase hover:bg-outline-variant transition-all">Web Apps</button>
+<button class="bg-surface-container text-on-surface-variant font-label-caps text-label-caps px-4 py-2 rounded-full uppercase hover:bg-outline-variant transition-all">APIs</button>
+<button class="bg-surface-container text-on-surface-variant font-label-caps text-label-caps px-4 py-2 rounded-full uppercase hover:bg-outline-variant transition-all">Open Source</button>
+</div>
+<!-- Projects Grid (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Project Card 1 (Large Feature) -->
+<div class="md:col-span-8 group project-card border border-outline-variant bg-surface-container-lowest overflow-hidden transition-all duration-300 hover:border-primary hover:shadow-lg">
+<div class="relative h-[400px] overflow-hidden bg-surface-container">
+<div class="project-image w-full h-full bg-cover bg-center transition-transform duration-500" data-alt="A clean, professional interface of a modern financial analytics dashboard. The design features sophisticated dark mode aesthetics with deep indigo and slate gray tones, high-contrast data visualizations, and crisp white typography. Soft neon-blue glowing accents highlight key metrics, reflecting a premium engineering-focused SaaS product. The atmosphere is clinical, efficient, and technologically advanced." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD_hKd_AN4lpGJR3ZW1coXVuB_RYZR5Ri097QWn1lFmIV5TPT856NUSIbZra-e93izPeQuf6kxTwPfvcq9WLBVszXc8JEZ4Ntq0cIrkECs5x32UX5W_-fzJzHuCHdeqth55KA93uOPQdx4MvKe5MfNh3Qp3-Snvpc-FojNxNePZDdDDgkKRE2k8qmwnVxfeaS9xYpbzlRC5_VWuCtCWI6Bz3s-5D62foO1_L-OQQ-F6WgYODPzhquWK')">
+</div>
+<div class="absolute top-4 right-4 flex gap-2">
+<span class="bg-background/80 backdrop-blur-md font-label-caps text-label-caps px-3 py-1 rounded-sm border border-outline-variant">WEB APP</span>
+</div>
+</div>
+<div class="p-stack-lg">
+<div class="flex justify-between items-start mb-2">
+<h2 class="font-h1 text-h1">FinArch Dashboard</h2>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">arrow_outward</span>
+</div>
+<p class="text-on-surface-variant mb-6 font-body-md">A real-time financial data processing engine with ultra-low latency visualization using WebSockets and optimized React rendering patterns.</p>
+<div class="flex gap-2">
+<span class="font-label-caps text-label-caps bg-surface-container-high px-2 py-1 rounded">REACT</span>
+<span class="font-label-caps text-label-caps bg-surface-container-high px-2 py-1 rounded">TYPESCRIPT</span>
+<span class="font-label-caps text-label-caps bg-surface-container-high px-2 py-1 rounded">REDIS</span>
+</div>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="md:col-span-4 group project-card border border-outline-variant bg-surface-container-lowest overflow-hidden transition-all duration-300 hover:border-primary hover:shadow-lg">
+<div class="h-[240px] overflow-hidden bg-surface-container">
+<div class="project-image w-full h-full bg-cover bg-center transition-transform duration-500" data-alt="A minimalist and high-tech visualization of a server rack with glowing fiber optic cables. The image uses a cool color palette of deep navy and electric cyan, emphasizing a sense of power and speed in an API infrastructure setting. The lighting is focused and dramatic, highlighting the precision of modern backend engineering in a professional data center environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDt0Mepevbmvml6wRhRsGnK7RxPS48T1Zq4guXYVx57HtHC0IrQDzuLhNgjlhqPQWXtp-1ZfURUmGfQ3voftAkyWgn3GzNl3_c7RHWurRuNKXZf0Des7QxpdtBO8NMJUxoQ6vE18H2OM6DM63w0y4CcMXjj93_3DquybHdbLvsnE2Qyg2Q7i6GEPYVCk-s3nEVyDFBiuMtb_iS06ZgLispPt2EDKe6MC80zYfr4PjGJVarivmbI_F5X')">
+</div>
+</div>
+<div class="p-stack-lg">
+<div class="flex gap-2 mb-3">
+<span class="bg-surface-container-high font-label-caps text-label-caps px-2 py-1 rounded">API</span>
+</div>
+<h3 class="font-h2 text-h2 mb-2 group-hover:text-primary transition-colors">VectorCore Engine</h3>
+<p class="text-on-surface-variant text-body-md mb-4">High-performance vector search API designed for RAG-based AI applications, processing 10k requests/sec.</p>
+<div class="flex gap-2">
+<span class="font-label-caps text-label-caps bg-surface-container-high px-2 py-1 rounded">GO</span>
+<span class="font-label-caps text-label-caps bg-surface-container-high px-2 py-1 rounded">RUST</span>
+</div>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="md:col-span-4 group project-card border border-outline-variant bg-surface-container-lowest overflow-hidden transition-all duration-300 hover:border-primary hover:shadow-lg">
+<div class="h-[240px] overflow-hidden bg-surface-container">
+<div class="project-image w-full h-full bg-cover bg-center transition-transform duration-500" data-alt="An abstract representation of open source collaboration, featuring a glowing tree structure formed by interconnected nodes and code snippets. The aesthetic is clean and futuristic, using a palette of white, soft gray, and a single striking indigo accent. The composition is balanced and airy, suggesting organic growth and technical robustness within a modern software ecosystem." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZf88kaTLclsYObkfmlpI3UXVgXc57qz8p7iVY2LT9HLwnfKOSLJoze86OOilXrgms_g8v1hQsX_BNf52pa-BMYjTjcIEcnnfOIJjSGeqRpq6WY5Bb4u1xWAeULdA43gQ1arH11wUEoqx03GH8hosC3VrNnEek9RXtmvKsD-H6g7aggvmFwrU5vUPIV4z4rQn2ptRlvu2-ZeTnGr_TcIy_bqpLkf2PWPZo_dwzvDRJ-h56Z6rQbi_5')">
+</div>
+</div>
+<div class="p-stack-lg">
+<div class="flex gap-2 mb-3">
+<span class="bg-surface-container-high font-label-caps text-label-caps px-2 py-1 rounded">OPEN SOURCE</span>
+</div>
+<h3 class="font-h2 text-h2 mb-2 group-hover:text-primary transition-colors">T-Kit UI</h3>
+<p class="text-on-surface-variant text-body-md mb-4">A headless component library for technical dashboards, used by over 500 engineering teams globally.</p>
+<div class="flex gap-2">
+<span class="font-label-caps text-label-caps bg-surface-container-high px-2 py-1 rounded">TAILWIND</span>
+<span class="font-label-caps text-label-caps bg-surface-container-high px-2 py-1 rounded">VUE</span>
+</div>
+</div>
+</div>
+<!-- Project Card 4 -->
+<div class="md:col-span-8 group project-card border border-outline-variant bg-surface-container-lowest overflow-hidden transition-all duration-300 hover:border-primary hover:shadow-lg">
+<div class="relative h-[320px] overflow-hidden bg-surface-container">
+<div class="project-image w-full h-full bg-cover bg-center transition-transform duration-500" data-alt="A top-down view of a designer's workspace combined with a digital screen showing a complex architectural schematic for a cloud-native application. The color scheme is professional and muted, featuring off-whites, light grays, and deep indigo lines. Sharp, clean vectors and technical diagrams represent complex system integrations, bathed in a soft, even light that conveys clarity and precision." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC4qUift2-KKMG0TS5CNqQCHtvMMNBHl7e5UN6Gs2HkbhCfjQ8xrJ-J9pJxoVUry4ktzd8X7dAs-A7MA6zbeXGclTOI0Xt28lWkT0Z5NJKAFi9EjHNlUKQdv02w2KqCNqVK4jholWmT6RkF72VdQ4RRDJQkCXwu7kt7D_enLwXpsUvy8xIz2B2ftcSOWferERdVwWQjHEGN2qaQIQFOIgh16eR5TIYw3guZoCsUge3SY2To13YIQRgA')">
+</div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-background/80 backdrop-blur-md font-label-caps text-label-caps px-3 py-1 rounded-sm border border-outline-variant">WEB APP</span>
+</div>
+</div>
+<div class="p-stack-lg">
+<div class="flex justify-between items-start mb-2">
+<h2 class="font-h1 text-h1">AuthLayer Pro</h2>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">arrow_outward</span>
+</div>
+<p class="text-on-surface-variant mb-6 font-body-md">Enterprise-grade authentication shell with built-in RBAC, multi-tenancy, and audit logging for security-first SaaS platforms.</p>
+<div class="flex gap-2">
+<span class="font-label-caps text-label-caps bg-surface-container-high px-2 py-1 rounded">NODE.JS</span>
+<span class="font-label-caps text-label-caps bg-surface-container-high px-2 py-1 rounded">POSTGRES</span>
+<span class="font-label-caps text-label-caps bg-surface-container-high px-2 py-1 rounded">DOCKER</span>
+</div>
+</div>
+</div>
+</div>
+<!-- CTA Section -->
+<section class="mt-section-gap py-stack-lg bg-surface-container rounded-xl text-center px-6">
+<h2 class="font-h1 text-h1 mb-4">Have a technical challenge?</h2>
+<p class="text-on-surface-variant mb-8 max-w-xl mx-auto">I'm always looking for ambitious projects that require rigorous engineering and thoughtful architecture.</p>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-bold hover:opacity-90 active:scale-95 transition-all">
+                Let's Build Together
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-stack-md max-w-container-max mx-auto border-t border-outline-variant dark:border-outline bg-surface dark:bg-on-background">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-display text-body-lg font-bold text-on-surface dark:text-surface-lowest">DevArchitect</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">© 2024 DevArchitect. Built with technical rigor.</p>
+</div>
+<div class="flex gap-stack-lg">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-outline hover:text-primary transition-colors uppercase" href="#">Github</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-outline hover:text-primary transition-colors uppercase" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-outline hover:text-primary transition-colors uppercase" href="#">Twitter</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-outline hover:text-primary transition-colors uppercase" href="#">RSS</a>
+</div>
+</footer>
+<script>
+        // Micro-interactions for Project Cards
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Simple filtering logic (Visual feedback only for this static demo)
+        const filterButtons = document.querySelectorAll('.flex.flex-wrap.gap-stack-sm button');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-on-primary');
+                    b.classList.add('bg-surface-container', 'text-on-surface-variant');
+                });
+                btn.classList.add('bg-primary', 'text-on-primary');
+                btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+            });
+        });
+    </script>
+</body></html>
